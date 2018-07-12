@@ -22,11 +22,13 @@ If a new trail is stated, make the todos for that trail as a separate sub-sectio
 
 # Content / Trails
 ## HLT01
-- Produce content
+- Produce [HLT01-Content]
 
  
 
 [Embedly]: https://embed.ly/ "Embedly"
 [repl.it]: https://repl.it/ "repl.it"
+
+[HLT01-Content]: https://github.com/haskellindia/haskellindia.github.io/wiki/HLT01-ToC
 
 [arvindd]: https://github.com/arvindd
